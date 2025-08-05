@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quickcart - Shop Smart, Shop Fast</title>
+    <link rel="icon" href="img.jpeg">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: black;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            background-color: midnightblue;
+            padding: 15px;
+            display: flex;
+            justify-content: left;
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-weight: bold;
+            transition: background 0.3s ease-in-out;
+        }
+
+        nav a:hover {
+            background-color: rgb(0, 255, 255);
+            border-radius: 5px;
+        }
+
+        .header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .header img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            font-size: 18px;
+            max-width: 600px;
+            color: beige;
+            font-weight: bold;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        .submit {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #ff5733;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: none;
+        }
+
+
+
+        .gallery-item:hover .submit {
+            display: block;
+        }
+
+
+        .contact {
+            margin: 20px;
+            padding: 20px;
+            background-color: rgba(238, 124, 72, 0.1);
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        .contact a {
+            color: #ff8c00;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        .contact {
+            display: inline-block;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 250px;
+        }
+
+        .contact :hover {
+            transform: scale(1.2);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact  h2 {
+            margin-bottom: 10px;
+        }
+
+        .contact  a {
+            color: #ffeb3b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+     </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#content">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <div class="header">
+        <img src="img.jpeg" alt="Quickcart Logo">
+        <h1 class="glow">Quickcart</h1>
+    </div>
+
+    <div id="content" class="content">
+        <marquee behavior="slide" direction="left"> <p>🚀 QuickCart – Shopping Made Fast & Easy! <br> Get what you love, delivered in a flash. <br> Shop smart, shop
+            quick—only on QuickCart!</p>   </marquee>
+          
+    </div>
+
+    <div class="gallery" id="gallery">
+        <div class="gallery-item">
+            <img src="img1.webp" alt="Product Image 1">
+            <a href="view detail.html" button class="submit">view</button></a>
+        </div>
+        <div class="gallery-item">
+            <img src="img 2.webp" alt="Product Image 2">
+            <a href="view detail.html" button class="submit">view</button></a>
+        </div>
+        <div class="gallery-item">
+            <img src="img 3.webp" alt="Product Image 3">
+            <a href="view detail.html" button class="submit">view</button></a>
+        </div>
+        <div class="gallery-item">
+            <img src="img 4.webp" alt="Product Image 4">
+            <a href="view detail.html" button class="submit">view</button></a>
+        </div>
+        <div class="gallery-item">
+            <img src="img 5.webp" alt="Product Image 5">
+            <a href="view detail.html" button class="submit">view</button></a>
+
+        </div>
+           <div class="gallery-item">
+            <img src="img 6.webp" alt="Product Image 5">
+            <a href="view detail.html" button class="submit">view</button></a>
+
+        </div>
+        <div class="gallery-item">
+            <img src="img 7.webp" alt="Product Image 5">
+            <a href="view detail.html" button class="submit">view</button></a>
+
+        </div>
+        <div class="gallery-item">
+            <img src="img 8].webp" alt="Product Image 5">
+            <a href="view detail.html" button class="submit">view</button></a>
+
+        </div>
+        <div class="gallery-item">
+            <img src="img 7.webp" alt="Product Image 5">
+            <a href="view detail.html" button class="submit">view</button></a>
+
+        </div>
+        <div class="gallery-item">
+            <img src="img 8].webp" alt="Product Image 5">
+            <a href="view detail.html" button class="submit">view</button></a>
+
+        </div>
+    </div>
+
+
+
+    <div id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:quickcart@company.com">quickbuy@company.com</a></p>
+        <p>Phone: <a href="tel:+917904299967">+91 79042 99967</a></p>
+    </div>
+
+
+</body>
+
+</html>
